@@ -1,5 +1,4 @@
 import * as fs from 'node:fs';
-import {start} from "node:repl";
 
 console.log("+-+-+-+ Advent of Code : Day 6 +-+-+-+");
 console.log("=============== Part 1 ===============");
